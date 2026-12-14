@@ -1,14 +1,11 @@
----
 # **OCTAVE CODES - PHYSICS**
-> Calculos modelados nas materias de Física Computacional I e II no Software Octave <br>
+> Cálculos modelados nas matérias de Física Computacional I e II no software GNU Octave <br>
 > FACULDADE DE FÍSICA | INSTITUTO DE CIENCIAS EXATAS E NATURAIS | **UFPA**
-##
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=0A66C2&center=true&vCenter=true&width=900&lines=FACFIS;ICEN;UNIVERSIDADE+FEDERAL+DO+PARÁ"/>
 </p>
 
-##
 
 <p align="center">
 
@@ -40,7 +37,6 @@
 
 </p>
 
-#
 
 ## ⭐ Apoie o Projeto
 
@@ -51,7 +47,28 @@ Se você gostou:
 🍴 Faça um fork
 ```
 
-#
+
+## Conteúdo
+
+| Pasta | Método |
+|---|---|
+| [`EULER DIRETO`](EULER%20DIRETO/) | Método de Euler explícito para EDO |
+| [`RUNGE_KUTTA`](RUNGE_KUTTA/) | Método de Runge-Kutta para EDO |
+| [`SHOOTING`](SHOOTING/) | Método do tiro para problema de contorno |
+| [`EDO_FINITAS_DIRICHLET`](EDO_FINITAS_DIRICHLET/) | Diferenças finitas com condição de Dirichlet |
+| [`EDO_FINITAS_ROBIN`](EDO_FINITAS_ROBIN/) | Diferenças finitas com condição de Robin |
+| [`EDO_FEM`](EDO_FEM/) | Elementos finitos lineares 1D |
+| [`INTEGRATION_NUMERICA`](INTEGRATION_NUMERICA/) | Integração numérica: retângulos, trapézios e Simpson |
+| [`PONTO_MEDIO`](PONTO_MEDIO/) | Regra do ponto médio |
+| [`TRAPEZIO`](TRAPEZIO/) | Regra do trapézio com tolerância |
+| [`GAUSS`](GAUSS/) | Quadratura de Gauss com 2 pontos |
+
+## Como rodar
+
+```bash
+octave RUNGE_KUTTA/RUNGE_KUTTA.m
+```
+
 <!-- REPOS -->
 ---
 
