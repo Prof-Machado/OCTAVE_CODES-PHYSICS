@@ -38,16 +38,6 @@
 </p>
 
 
-## ⭐ Apoie o Projeto
-
-Se você gostou:
-
-```bash
-⭐ Dê uma estrela no repositório
-🍴 Faça um fork
-```
-
-
 ## Conteúdo
 
 | Pasta | Método |
@@ -68,6 +58,16 @@ Se você gostou:
 ```bash
 octave RUNGE_KUTTA/RUNGE_KUTTA.m
 ```
+
+## ⭐ Apoie o Projeto
+
+Se você gostou:
+
+```bash
+⭐ Dê uma estrela no repositório
+🍴 Faça um fork
+```
+
 
 <!-- REPOS -->
 ---
