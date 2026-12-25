@@ -52,6 +52,7 @@
 | [`PONTO_MEDIO`](PONTO_MEDIO/) | Regra do ponto médio |
 | [`TRAPEZIO`](TRAPEZIO/) | Regra do trapézio com tolerância |
 | [`GAUSS`](GAUSS/) | Quadratura de Gauss com 2 pontos |
+| [`NEWTON_RAPHSON`](NEWTON_RAPHSON/) | Newton-Raphson aplicado à equação de Kepler (órbitas) |
 
 ## Como rodar
 
