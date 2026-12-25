@@ -1,0 +1,25 @@
+name: Octave CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  run-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar GNU Octave e Xvfb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y octave xvfb
+
+      - name: Rodar cada script .m (com display virtual, por causa dos plots)
+        run: |
+          set -e
+          find . -name "*.m" | while read -r f; do
+            echo "::group::$f"
+            xvfb-run -a octave --no-gui --eval "run('$f');"
+            echo "::endgroup::"
+          done
