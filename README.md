@@ -40,24 +40,45 @@
 
 ## Conteúdo
 
+Os métodos estão agrupados por categoria. Cada pasta tem um `README.md`
+próprio explicando o método, a equação resolvida e os parâmetros do
+script.
+
+### 1. EDO — Problema de Valor Inicial (`01_EDO_VALOR_INICIAL/`)
+
 | Pasta | Método |
 |---|---|
-| [`EULER DIRETO`](EULER%20DIRETO/) | Método de Euler explícito para EDO |
-| [`RUNGE_KUTTA`](RUNGE_KUTTA/) | Método de Runge-Kutta para EDO |
-| [`SHOOTING`](SHOOTING/) | Método do tiro para problema de contorno |
-| [`EDO_FINITAS_DIRICHLET`](EDO_FINITAS_DIRICHLET/) | Diferenças finitas com condição de Dirichlet |
-| [`EDO_FINITAS_ROBIN`](EDO_FINITAS_ROBIN/) | Diferenças finitas com condição de Robin |
-| [`EDO_FEM`](EDO_FEM/) | Elementos finitos lineares 1D |
-| [`INTEGRATION_NUMERICA`](INTEGRATION_NUMERICA/) | Integração numérica: retângulos, trapézios e Simpson |
-| [`PONTO_MEDIO`](PONTO_MEDIO/) | Regra do ponto médio |
-| [`TRAPEZIO`](TRAPEZIO/) | Regra do trapézio com tolerância |
-| [`GAUSS`](GAUSS/) | Quadratura de Gauss com 2 pontos |
-| [`NEWTON_RAPHSON`](NEWTON_RAPHSON/) | Newton-Raphson aplicado à equação de Kepler (órbitas) |
+| [`EULER_DIRETO`](01_EDO_VALOR_INICIAL/EULER_DIRETO/) | Método de Euler explícito para EDO |
+| [`RUNGE_KUTTA`](01_EDO_VALOR_INICIAL/RUNGE_KUTTA/) | Método de Runge-Kutta de 4ª ordem para EDO |
+
+### 2. EDO — Problema de Valor de Contorno (`02_EDO_VALOR_CONTORNO/`)
+
+| Pasta | Método |
+|---|---|
+| [`SHOOTING`](02_EDO_VALOR_CONTORNO/SHOOTING/) | Método do tiro para problema de contorno |
+| [`EDO_FINITAS_DIRICHLET`](02_EDO_VALOR_CONTORNO/EDO_FINITAS_DIRICHLET/) | Diferenças finitas com condição de Dirichlet |
+| [`EDO_FINITAS_ROBIN`](02_EDO_VALOR_CONTORNO/EDO_FINITAS_ROBIN/) | Diferenças finitas com condição de Robin |
+| [`EDO_FEM`](02_EDO_VALOR_CONTORNO/EDO_FEM/) | Elementos finitos lineares 1D |
+
+### 3. Integração Numérica (`03_INTEGRACAO_NUMERICA/`)
+
+| Pasta | Método |
+|---|---|
+| [`INTEGRATION_NUMERICA`](03_INTEGRACAO_NUMERICA/INTEGRATION_NUMERICA/) | Integração numérica: retângulos, trapézios e Simpson |
+| [`PONTO_MEDIO`](03_INTEGRACAO_NUMERICA/PONTO_MEDIO/) | Regra do ponto médio |
+| [`TRAPEZIO`](03_INTEGRACAO_NUMERICA/TRAPEZIO/) | Regra do trapézio com tolerância (adaptativa) |
+| [`GAUSS`](03_INTEGRACAO_NUMERICA/GAUSS/) | Quadratura de Gauss com 2 pontos |
+
+### 4. Raízes de Equações Não Lineares (`04_RAIZES_EQUACOES_NAO_LINEARES/`)
+
+| Pasta | Método |
+|---|---|
+| [`NEWTON_RAPHSON`](04_RAIZES_EQUACOES_NAO_LINEARES/NEWTON_RAPHSON/) | Newton-Raphson aplicado à equação de Kepler (órbitas) |
 
 ## Como rodar
 
 ```bash
-octave RUNGE_KUTTA/RUNGE_KUTTA.m
+octave 01_EDO_VALOR_INICIAL/RUNGE_KUTTA/RUNGE_KUTTA.m
 ```
 
 ## ⭐ Apoie o Projeto

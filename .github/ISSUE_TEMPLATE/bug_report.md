@@ -5,7 +5,7 @@ title: "[BUG] "
 labels: bug
 ---
 
-**Qual script?** (ex.: RUNGE_KUTTA/RUNGE_KUTTA.m)
+**Qual script?** (ex.: 01_EDO_VALOR_INICIAL/RUNGE_KUTTA/RUNGE_KUTTA.m)
 
 **O que aconteceu:**
 
