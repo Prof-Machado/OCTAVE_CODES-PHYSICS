@@ -20,7 +20,7 @@ for i=1:n-1
         K(i+1,i)=1;
         K(i,i+1)=1;
     end
-    d(i) = -dx^2*fx(i);
+    d(i) = -dx^2*fx(i+1);
 end
 
 d(1) -= a;

@@ -50,6 +50,7 @@ script.
 |---|---|
 | [`EULER_DIRETO`](01_EDO_VALOR_INICIAL/EULER_DIRETO/) | Método de Euler explícito para EDO |
 | [`RUNGE_KUTTA`](01_EDO_VALOR_INICIAL/RUNGE_KUTTA/) | Método de Runge-Kutta de 4ª ordem para EDO |
+| [`RUNGE_KUTTA_SISTEMA`](01_EDO_VALOR_INICIAL/RUNGE_KUTTA_SISTEMA/) | Runge-Kutta para sistema acoplado de EDOs (oscilador harmônico) |
 
 ### 2. EDO — Problema de Valor de Contorno (`02_EDO_VALOR_CONTORNO/`)
 
@@ -74,6 +75,7 @@ script.
 | Pasta | Método |
 |---|---|
 | [`NEWTON_RAPHSON`](04_RAIZES_EQUACOES_NAO_LINEARES/NEWTON_RAPHSON/) | Newton-Raphson aplicado à equação de Kepler (órbitas) |
+| [`BISSECAO`](04_RAIZES_EQUACOES_NAO_LINEARES/BISSECAO/) | Bisseção aplicada ao nível de energia do poço de potencial finito |
 
 ## Como rodar
 
